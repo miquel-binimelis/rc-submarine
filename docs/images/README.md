@@ -4,3 +4,8 @@ Images for the engineering log.
 - `fairing_v2_fit_section.png` - section showing the end cap inside the fairing sleeve.
 - `thruster_layout_v0.png` - isometric view of the four thruster envelopes on the hull.
 - `thruster_layout_top_v0.png` - top view of the thruster layout.
+- `stern_cap_v2_glands.png`: stern end cap v2 with the five PG9 gland holes.
+- `stern_cap_v2_section.png`: half section of the stern cap showing the counterbore and the 4 mm wall.
+- `fairing_v3_cable_exits.png`: stern fairing with the side and tip cable exits.
+- `fairing_v3_rib_notch.png`: notch cut through the stern ribs for the motor cables.
+- `end_cap_v1_groove_measure.png`: measurement of the O-ring groove floor diameter in `end_cap_v1`.
